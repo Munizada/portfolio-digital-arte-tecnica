@@ -1,0 +1,142 @@
+<!doctype html>
+<!-- Responsavel pela pagina CSS Art: Luis Fernando -->
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CSS Art | Portfólio Digital</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Voltar para a página inicial">
+        <span class="brand-mark"></span>
+        Portfólio Digital
+      </a>
+      <nav class="nav" aria-label="Menu de navegação">
+        <a href="index.html">Início</a>
+        <a href="prompts-pixel.html">Prompts + Pixel Art</a>
+        <a href="glitch.html">Glitch Art</a>
+        <a href="css-art.html" aria-current="page">CSS Art</a>
+      </nav>
+    </header>
+
+    <main class="work-page">
+      <section class="page-heading">
+        <p class="kicker">Página 3</p>
+        <h1>Pincel de Código (CSS Art)</h1>
+        <p>
+          A proposta foi reinterpretar uma obra geométrica usando apenas elementos HTML
+          e CSS. O código funciona como pincel: em vez de tinta, a composição é formada
+          por grades, bordas, cores e proporções.
+        </p>
+      </section>
+
+      <section class="split-section css-art-section">
+        <div>
+          <p class="section-label">Obra original utilizada como referência</p>
+          <h2>Mondrian + Malevich</h2>
+          <p>
+            A referência principal foi <strong>Composition II in Red, Blue, and Yellow</strong>,
+            de Piet Mondrian, por causa da grade preta, dos blocos brancos e das cores
+            primárias. A imagem original aparece abaixo para comparação com a releitura.
+          </p>
+          <p>
+            A releitura também incorpora a ideia de formas geométricas flutuantes
+            associada ao suprematismo de Kazimir Malevich. Nenhuma imagem pronta foi
+            usada na composição em CSS: ela foi construída com divisões HTML e regras
+            de posicionamento, tamanho, cor e camadas.
+          </p>
+          <figure class="image-frame reference-frame">
+            <img src="assets/mondrian-composition-ii-reference.jpg" alt="Obra Composition II in Red, Blue, and Yellow, de Piet Mondrian, usada como referência visual.">
+            <figcaption>Obra original de referência: Piet Mondrian, Composition II in Red, Blue, and Yellow, 1930. Fonte: Wikimedia Commons, domínio público.</figcaption>
+            <details class="code-inspector">
+              <summary><span>Inspecionar código</span></summary>
+              <pre><code>&lt;figure class="image-frame reference-frame"&gt;
+  &lt;img src="assets/mondrian-composition-ii-reference.jpg"
+       alt="Obra Composition II in Red, Blue, and Yellow..."&gt;
+  &lt;figcaption&gt;Obra original de referência: Piet Mondrian...&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+              <p>Esta imagem entra apenas como referência visual para comparar com a releitura criada em código.</p>
+            </details>
+          </figure>
+        </div>
+        <div class="css-art-wrap" aria-label="Releitura geométrica feita em HTML e CSS">
+          <div class="coded-canvas">
+            <span class="block white a"></span>
+            <span class="block yellow b"></span>
+            <span class="block white c"></span>
+            <span class="block red d"></span>
+            <span class="block white e"></span>
+            <span class="block blue f"></span>
+            <span class="block black g"></span>
+            <span class="block white h"></span>
+            <span class="block yellow i"></span>
+            <span class="floating red"></span>
+            <span class="floating blue"></span>
+            <span class="floating yellow"></span>
+          </div>
+          <details class="code-inspector code-inspector-light">
+            <summary><span>Inspecionar código</span></summary>
+            <pre><code>&lt;div class="coded-canvas"&gt;
+  &lt;span class="block white a"&gt;&lt;/span&gt;
+  &lt;span class="block yellow b"&gt;&lt;/span&gt;
+  &lt;span class="block red d"&gt;&lt;/span&gt;
+  &lt;span class="block blue f"&gt;&lt;/span&gt;
+  &lt;span class="floating red"&gt;&lt;/span&gt;
+  ...
+&lt;/div&gt;
+
+.coded-canvas {
+  position: relative;
+  aspect-ratio: 1;
+  border: 10px solid var(--line);
+}</code></pre>
+            <p>A recriação não usa imagem externa: os retângulos são elementos HTML posicionados e coloridos pelo CSS.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="process-section">
+        <div class="process-title">
+          <p class="section-label">Explicação do processo de construção</p>
+          <h2>Como o código virou composição</h2>
+        </div>
+        <div class="step-grid">
+          <article>
+            <span>01</span>
+            <h3>Grade estrutural</h3>
+            <p>
+              Primeiro foi criada uma área quadrada com fundo claro e bordas pretas
+              grossas, lembrando a organização visual de Mondrian.
+            </p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Blocos de cor</h3>
+            <p>
+              As áreas vermelha, azul e amarela foram posicionadas com coordenadas em
+              CSS, variando tamanho e proporção para não copiar a obra original.
+            </p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Releitura</h3>
+            <p>
+              Três formas inclinadas foram adicionadas sobre a grade para aproximar a
+              composição da ideia de movimento geométrico de Malevich.
+            </p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Resultado</h3>
+            <p>
+              O resultado mantém a lógica geométrica da referência, mas transforma a
+              obra em uma nova peça digital criada apenas por HTML e CSS.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<!-- Responsavel pela pagina Glitch Art: Vinicius -->
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Glitch Art | Portfólio Digital</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Voltar para a página inicial">
+        <span class="brand-mark"></span>
+        Portfólio Digital
+      </a>
+      <nav class="nav" aria-label="Menu de navegação">
+        <a href="index.html">Início</a>
+        <a href="prompts-pixel.html">Prompts + Pixel Art</a>
+        <a href="glitch.html" aria-current="page">Glitch Art</a>
+        <a href="css-art.html">CSS Art</a>
+      </nav>
+    </header>
+
+    <main class="work-page">
+      <section class="page-heading">
+        <p class="kicker">Página 2</p>
+        <h1>Glitch Art</h1>
+        <p>
+          A imagem digital foi tratada como um conjunto de dados manipuláveis. Ao
+          alterar cores, canais e blocos por HTML e CSS, a falha deixa de ser apenas
+          erro técnico e passa a funcionar como linguagem artística.
+        </p>
+      </section>
+
+      <section class="gallery-two">
+        <figure class="image-frame">
+          <img src="assets/rio-original.png" alt="Ilustração original do Cristo Redentor no Rio de Janeiro.">
+          <figcaption>Imagem original: ponto turístico do Rio de Janeiro.</figcaption>
+          <details class="code-inspector">
+            <summary><span>Inspecionar código</span></summary>
+            <pre><code>&lt;figure class="image-frame"&gt;
+  &lt;img src="assets/rio-original.png"
+       alt="Ilustração original do Cristo Redentor no Rio de Janeiro."&gt;
+  &lt;figcaption&gt;Imagem original: ponto turístico do Rio de Janeiro.&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+            <p>Esta é a base antes da intervenção: uma imagem comum, sem efeito de erro.</p>
+          </details>
+        </figure>
+        <figure class="image-frame glitch-code-frame">
+          <div class="glitch-coded" role="img" aria-label="Versão glitch da imagem do Rio criada com camadas, filtros, faixas e blocos em HTML e CSS.">
+            <span class="glitch-layer base"></span>
+            <span class="glitch-layer red-channel"></span>
+            <span class="glitch-layer cyan-channel"></span>
+            <span class="glitch-slice slice-one"></span>
+            <span class="glitch-slice slice-two"></span>
+            <span class="glitch-slice slice-three"></span>
+            <span class="glitch-block block-one"></span>
+            <span class="glitch-block block-two"></span>
+            <span class="glitch-block block-three"></span>
+            <span class="glitch-scanlines"></span>
+          </div>
+          <figcaption>Imagem modificada: glitch art produzida por HTML e CSS sobre a imagem original.</figcaption>
+          <details class="code-inspector">
+            <summary><span>Inspecionar código</span></summary>
+            <pre><code>&lt;div class="glitch-coded" role="img"&gt;
+  &lt;span class="glitch-layer base"&gt;&lt;/span&gt;
+  &lt;span class="glitch-layer red-channel"&gt;&lt;/span&gt;
+  &lt;span class="glitch-layer cyan-channel"&gt;&lt;/span&gt;
+  &lt;span class="glitch-slice slice-one"&gt;&lt;/span&gt;
+  &lt;span class="glitch-block block-one"&gt;&lt;/span&gt;
+  &lt;span class="glitch-scanlines"&gt;&lt;/span&gt;
+&lt;/div&gt;
+
+.glitch-layer {
+  background-image: url("assets/rio-original.png");
+  background-size: cover;
+}
+
+.red-channel {
+  mix-blend-mode: screen;
+  transform: translateX(14px);
+}
+&lt;/figure&gt;</code></pre>
+            <p>O defeito não é uma imagem pronta: o código reaproveita a imagem original e cria a falha com camadas, filtros, deslocamentos, recortes e blocos.</p>
+          </details>
+        </figure>
+      </section>
+
+      <section class="process-section">
+        <div class="process-title">
+          <p class="section-label">Explicação do processo</p>
+          <h2>Como a imagem foi corrompida</h2>
+        </div>
+        <div class="step-grid">
+          <article>
+            <span>01</span>
+            <h3>Escolha da imagem</h3>
+            <p>
+              A imagem base representa um ponto turístico comum: o Cristo Redentor, com
+              morros, cidade, mar e céu claro.
+            </p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Deslocamento de canais</h3>
+            <p>
+              O código criou camadas sobre a imagem original e deslocou versões
+              coloridas em vermelho e ciano, simulando separação dos canais RGB.
+            </p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Faixas e blocos</h3>
+            <p>
+              Faixas horizontais foram recortadas com CSS e movidas para lados
+              diferentes. Blocos magenta, ciano e amarelos simulam dados corrompidos.
+            </p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Ruído final</h3>
+            <p>
+              Linhas de varredura, mistura de cores e pequenos saltos animados reforçam
+              a estética de tela quebrada, arquivo danificado e instabilidade.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+PORTFOLIO DIGITAL - ARTE, HISTORIA E TECNICA
+
+Este trabalho e um site simples feito com HTML e CSS.
+Ele nao precisa de instalacao, internet, conta ou programa especial.
+
+COMO ABRIR
+
+1. Abra a pasta do trabalho.
+2. Clique duas vezes no arquivo index.html.
+3. O site vai abrir no navegador.
+4. Use o menu superior para acessar as paginas:
+   - Inicio
+   - Prompts + Pixel Art
+   - Glitch Art
+   - CSS Art
+
+ARQUIVOS PRINCIPAIS
+
+- index.html: pagina inicial do portfolio.
+- prompts-pixel.html: imagem gerada por IA, prompts e Pixel Art 10x10.
+- glitch.html: imagem original e efeito glitch criado por codigo.
+- css-art.html: referencia original e releitura feita com HTML/CSS.
+- styles.css: arquivo que organiza o visual, as cores, as grades e os efeitos.
+- assets: pasta com as imagens usadas como arquivos ou referencias.
+
+RESPONSAVEIS
+
+- Pagina principal: Arthur Muniz.
+- Prompt + Pixel Art: Joao Paulo.
+- Glitch Art: Vinicius.
+- CSS Art: Luis Fernando.
+
+OBSERVACOES
+
+- A Pixel Art foi feita em uma grade 10x10 com HTML e CSS.
+- O efeito Glitch foi feito por codigo, usando a imagem original como base.
+- A CSS Art foi feita apenas com elementos HTML e CSS.
+- As imagens de referencia aparecem apenas para comparacao visual.
+- Os botoes "Inspecionar codigo" mostram partes do codigo usado em cada atividade.
